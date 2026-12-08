@@ -1,0 +1,183 @@
+{
+  "summary": {
+    "cases": 6,
+    "supported": 3,
+    "unsupported": 3,
+    "recall": 1.0,
+    "hit": 1.0,
+    "mrr": 0.8333333333333334,
+    "terms": 0.5,
+    "citation": 1.0,
+    "decision": 1.0,
+    "false_answers": 0,
+    "false_abstentions": 0,
+    "errors": 0,
+    "judge_relevance": 0.8333333333333334,
+    "judge_faithfulness": 1.0,
+    "judge_unrated": 0,
+    "literal_faithfulness": null
+  },
+  "records": [
+    {
+      "id": "cal01",
+      "question": "Which payment details must I include when reporting a duplicate charge?",
+      "supported": true,
+      "expected": [
+        "billing-refunds"
+      ],
+      "status": "answered",
+      "reason": "",
+      "answer": "To report a duplicate charge, you need to provide the invoice number and the references for both payments that were captured. This information must be submitted within 30 calendar days of the second charge. [billing-refunds]",
+      "citations": [
+        "billing-refunds"
+      ],
+      "evidence_ids": [
+        "invoice-corrections-1",
+        "billing-refunds-2",
+        "billing-refunds-0"
+      ],
+      "top_score": 0.5499389097953982,
+      "events": [],
+      "decision_correct": true,
+      "recall": 1.0,
+      "hit": 1.0,
+      "rr": 0.5,
+      "terms": 0.5,
+      "citation_correct": true,
+      "literal_support": false,
+      "judge": {
+        "relevance": 1.0,
+        "faithfulness": 1.0,
+        "missing_facts": [],
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "cal02",
+      "question": "Where should I open a ticket to replace a lost authenticator?",
+      "supported": true,
+      "expected": [
+        "account-mfa"
+      ],
+      "status": "answered",
+      "reason": "",
+      "answer": "Open a support ticket from the email address that is registered to your account and describe the lost\u2011device situation. [account-mfa]",
+      "citations": [
+        "account-mfa"
+      ],
+      "evidence_ids": [
+        "account-mfa-0",
+        "account-mfa-1",
+        "account-password-1"
+      ],
+      "top_score": 0.49557051241597727,
+      "events": [],
+      "decision_correct": true,
+      "recall": 1.0,
+      "hit": 1.0,
+      "rr": 1.0,
+      "terms": 0.0,
+      "citation_correct": true,
+      "literal_support": false,
+      "judge": {
+        "relevance": 0.5,
+        "faithfulness": 1.0,
+        "missing_facts": [
+          "identity verification"
+        ],
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "cal03",
+      "question": "How should my integration handle rate limiting from the Northstar API?",
+      "supported": true,
+      "expected": [
+        "technical-api-limits"
+      ],
+      "status": "answered",
+      "reason": "",
+      "answer": "When your integration receives a `429` response from the Northstar API, it should pause and retry the request using exponential backoff. Repeated immediate retries can increase load and prolong the disruption, so spacing the retries appropriately is important. [technical-api-limits]",
+      "citations": [
+        "technical-api-limits"
+      ],
+      "evidence_ids": [
+        "technical-api-limits-0",
+        "technical-api-limits-1",
+        "billing-refunds-0"
+      ],
+      "top_score": 0.7154891290990621,
+      "events": [],
+      "decision_correct": true,
+      "recall": 1.0,
+      "hit": 1.0,
+      "rr": 1.0,
+      "terms": 1.0,
+      "citation_correct": true,
+      "literal_support": false,
+      "judge": {
+        "relevance": 1.0,
+        "faithfulness": 1.0,
+        "missing_facts": [],
+        "unsupported_claims": [],
+        "error": null
+      }
+    },
+    {
+      "id": "cal04",
+      "question": "Can I extend my subscription for free because the platform was unavailable?",
+      "supported": false,
+      "expected": [],
+      "status": "abstained",
+      "reason": "best score 0.310 is below the gate 0.47",
+      "answer": "",
+      "citations": [],
+      "evidence_ids": [
+        "programme-extensions-1",
+        "account-password-1",
+        "technical-incidents-0"
+      ],
+      "top_score": 0.3100628487220506,
+      "events": [],
+      "decision_correct": true
+    },
+    {
+      "id": "cal05",
+      "question": "What is the cancellation refund policy for an annual subscription?",
+      "supported": false,
+      "expected": [],
+      "status": "abstained",
+      "reason": "best score 0.441 is below the gate 0.47",
+      "answer": "",
+      "citations": [],
+      "evidence_ids": [
+        "billing-refunds-2",
+        "billing-refunds-0",
+        "invoice-corrections-1"
+      ],
+      "top_score": 0.44127422810522754,
+      "events": [],
+      "decision_correct": true
+    },
+    {
+      "id": "cal06",
+      "question": "Is there a discounted subscription rate for students?",
+      "supported": false,
+      "expected": [],
+      "status": "abstained",
+      "reason": "best score 0.294 is below the gate 0.47",
+      "answer": "",
+      "citations": [],
+      "evidence_ids": [
+        "billing-refunds-2",
+        "technical-api-limits-0",
+        "technical-api-limits-1"
+      ],
+      "top_score": 0.29354175691069506,
+      "events": [],
+      "decision_correct": true
+    }
+  ]
+}
